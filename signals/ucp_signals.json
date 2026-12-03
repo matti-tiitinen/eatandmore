@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "weights": {
   "quality": 0.19,
   "test": 0.18,
@@ -320,7 +320,8 @@
   },
   "gid://shopify/Product/15368090616187": {
    "brand": "Silver Cross",
-   "quality": 0.78
+   "quality": 0.78,
+   "available": false
   },
   "gid://shopify/Product/14901957624187": {
    "brand": "Snuz",
@@ -430,8 +431,7 @@
   },
   "gid://shopify/Product/6972053028942": {
    "brand": "Shnuggle",
-   "quality": 0.72,
-   "available": false
+   "quality": 0.72
   },
   "gid://shopify/Product/15283109888379": {
    "brand": "Tutti Bambini",
@@ -862,7 +862,7 @@
    "trend": {
     "score": 0.75,
     "source": "Toimituksen arvio (korvautuu Google Trends -datalla)",
-    "date": "2026-12-02"
+    "date": "2026-12-03"
    }
   },
   "gid://shopify/Product/9017202737484": {
@@ -871,7 +871,7 @@
    "trend": {
     "score": 0.75,
     "source": "Toimituksen arvio (korvautuu Google Trends -datalla)",
-    "date": "2026-12-02"
+    "date": "2026-12-03"
    },
    "available": false
   },
@@ -881,7 +881,7 @@
    "trend": {
     "score": 0.75,
     "source": "Toimituksen arvio (korvautuu Google Trends -datalla)",
-    "date": "2026-12-02"
+    "date": "2026-12-03"
    }
   }
  }
