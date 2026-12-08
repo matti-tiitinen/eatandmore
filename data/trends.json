@@ -1,118 +1,118 @@
 {
  "brands": {
   "BabyBjörn": {
-   "score": 0.468,
-   "growth": 1.118,
+   "score": 0.41,
+   "growth": 1.06,
    "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-   "date": "2026-12-07"
+   "date": "2026-12-08"
   },
   "BeSafe": {
-   "score": 0.848,
-   "growth": 1.498,
+   "score": 0.592,
+   "growth": 1.242,
    "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-   "date": "2026-12-07"
+   "date": "2026-12-08"
   },
   "Bugaboo": {
-   "score": 0.19,
-   "growth": 0.84,
+   "score": 0.232,
+   "growth": 0.882,
    "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-   "date": "2026-12-07"
+   "date": "2026-12-08"
   },
   "Cybex": {
-   "score": 0.44,
-   "growth": 1.09,
+   "score": 0.398,
+   "growth": 1.048,
    "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-   "date": "2026-12-07"
+   "date": "2026-12-08"
   },
   "Done by Deer": {
-   "score": 0.746,
-   "growth": 1.396,
+   "score": 0.682,
+   "growth": 1.332,
    "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-   "date": "2026-12-07"
+   "date": "2026-12-08"
   },
   "Emmaljunga": {
-   "score": 0.17,
-   "growth": 0.82,
+   "score": 0.212,
+   "growth": 0.862,
    "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-   "date": "2026-12-07"
+   "date": "2026-12-08"
   },
   "Ergobaby": {
-   "score": 0.292,
-   "growth": 0.942,
+   "score": 0.152,
+   "growth": 0.802,
    "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-   "date": "2026-12-07"
+   "date": "2026-12-08"
   },
   "Gugguu": {
-   "score": 0.507,
-   "growth": 1.157,
+   "score": 0.573,
+   "growth": 1.223,
    "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-   "date": "2026-12-07"
+   "date": "2026-12-08"
   },
   "Joolz": {
-   "score": 1.0,
-   "growth": 1.972,
+   "score": 0.317,
+   "growth": 0.967,
    "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-   "date": "2026-12-06"
+   "date": "2026-12-08"
   },
   "Konges": {
-   "score": 0.643,
-   "growth": 1.293,
+   "score": 0.785,
+   "growth": 1.435,
    "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-   "date": "2026-12-06"
+   "date": "2026-12-08"
   },
   "Liewood": {
-   "score": 0.478,
-   "growth": 1.128,
+   "score": 0.4,
+   "growth": 1.05,
    "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-   "date": "2026-12-07"
+   "date": "2026-12-08"
   },
   "Maxi-Cosi": {
-   "score": 1.0,
-   "growth": 1.895,
+   "score": 0.917,
+   "growth": 1.567,
    "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-   "date": "2026-12-07"
+   "date": "2026-12-08"
   },
   "Metsola": {
-   "score": 0.251,
-   "growth": 0.901,
+   "score": 0.426,
+   "growth": 1.076,
    "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-   "date": "2026-12-06"
+   "date": "2026-12-08"
   },
   "Momcozy": {
-   "score": 0.89,
-   "growth": 1.54,
+   "score": 0.978,
+   "growth": 1.628,
    "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-   "date": "2026-12-06"
+   "date": "2026-12-08"
   },
   "Stokke": {
-   "score": 0.268,
-   "growth": 0.918,
+   "score": 0.484,
+   "growth": 1.134,
    "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-   "date": "2026-12-06"
+   "date": "2026-12-08"
   },
   "VTech": {
    "score": 1.0,
-   "growth": 2.382,
+   "growth": 2.697,
    "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-   "date": "2026-12-06"
+   "date": "2026-12-08"
   },
   "bbhugme": {
    "score": 1.0,
-   "growth": 3.563,
+   "growth": 4.447,
    "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-   "date": "2026-12-06"
+   "date": "2026-12-08"
   },
   "Owlet": {
    "score": 1.0,
-   "growth": 2.066,
+   "growth": 2.32,
    "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-   "date": "2026-12-01"
+   "date": "2026-12-08"
   },
   "Tiny Love": {
-   "score": 1.0,
-   "growth": 1.964,
+   "score": 0.813,
+   "growth": 1.463,
    "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-   "date": "2026-12-06"
+   "date": "2026-12-08"
   }
  }
 }
