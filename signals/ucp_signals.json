@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "weights": {
   "quality": 0.19,
   "test": 0.18,
@@ -46,18 +46,18 @@
    "brand": "Bugaboo",
    "quality": 0.9,
    "trend": {
-    "score": 0.264,
+    "score": 0.245,
     "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   },
   "gid://shopify/Product/15355205681531": {
    "brand": "Cybex",
    "quality": 0.95,
    "trend": {
-    "score": 0.39,
+    "score": 0.395,
     "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    },
    "expert": {
     "score": 0.397,
@@ -75,9 +75,9 @@
    "brand": "Emmaljunga",
    "quality": 0.85,
    "trend": {
-    "score": 0.196,
+    "score": 0.199,
     "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   },
   "gid://shopify/Product/15316768424260": {
@@ -92,9 +92,9 @@
    "brand": "Cybex",
    "quality": 0.95,
    "trend": {
-    "score": 0.39,
+    "score": 0.395,
     "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   },
   "gid://shopify/Product/15270130450811": {
@@ -105,9 +105,9 @@
    "brand": "Bugaboo",
    "quality": 0.9,
    "trend": {
-    "score": 0.264,
+    "score": 0.245,
     "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   },
   "gid://shopify/Product/9345693679948": {
@@ -128,9 +128,9 @@
     "score": 0.844
    },
    "trend": {
-    "score": 0.39,
+    "score": 0.395,
     "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    },
    "expert": {
     "score": 0.5,
@@ -154,9 +154,9 @@
     "score": 0.689
    },
    "trend": {
-    "score": 0.39,
+    "score": 0.395,
     "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    },
    "expert": {
     "score": 0.556,
@@ -170,9 +170,9 @@
    "brand": "BeSafe",
    "quality": 0.9,
    "trend": {
-    "score": 0.637,
+    "score": 0.738,
     "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   },
   "gid://shopify/Product/15397243486592": {
@@ -192,9 +192,9 @@
    "brand": "Ergobaby",
    "quality": 0.85,
    "trend": {
-    "score": 0.154,
+    "score": 0.23,
     "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    },
    "expert": {
     "score": 0.714,
@@ -208,9 +208,9 @@
    "brand": "Ergobaby",
    "quality": 0.85,
    "trend": {
-    "score": 0.154,
+    "score": 0.23,
     "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   },
   "gid://shopify/Product/9146700497228": {
@@ -225,9 +225,9 @@
    "brand": "Stokke",
    "quality": 0.95,
    "trend": {
-    "score": 0.481,
+    "score": 0.482,
     "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    },
    "expert": {
     "score": 0.794,
@@ -249,18 +249,18 @@
    "brand": "Done by Deer",
    "quality": 0.8,
    "trend": {
-    "score": 0.697,
+    "score": 0.54,
     "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   },
   "gid://shopify/Product/15275209097595": {
    "brand": "bbhugme",
    "quality": 0.78,
    "trend": {
-    "score": 1.0,
+    "score": 0.957,
     "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   },
   "gid://shopify/Product/6863252684878": {
@@ -285,7 +285,7 @@
    "trend": {
     "score": 1.0,
     "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   },
   "gid://shopify/Product/3705947979854": {
@@ -296,23 +296,22 @@
    "brand": "Done by Deer",
    "quality": 0.8,
    "trend": {
-    "score": 0.697,
+    "score": 0.54,
     "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   },
   "gid://shopify/Product/15099615674747": {
    "brand": "Bibado",
-   "quality": 0.7,
-   "available": false
+   "quality": 0.7
   },
   "gid://shopify/Product/15396730175867": {
    "brand": "Liewood",
    "quality": 0.8,
    "trend": {
-    "score": 0.368,
+    "score": 0.459,
     "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   },
   "gid://shopify/Product/6793603678321": {
@@ -321,8 +320,7 @@
   },
   "gid://shopify/Product/15368090616187": {
    "brand": "Silver Cross",
-   "quality": 0.78,
-   "available": false
+   "quality": 0.78
   },
   "gid://shopify/Product/14901957624187": {
    "brand": "Snuz",
@@ -353,9 +351,9 @@
    "brand": "Maxi-Cosi",
    "quality": 0.75,
    "trend": {
-    "score": 0.99,
+    "score": 1.0,
     "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   },
   "gid://shopify/Product/6948902928462": {
@@ -377,18 +375,18 @@
    "brand": "Maxi-Cosi",
    "quality": 0.75,
    "trend": {
-    "score": 0.99,
+    "score": 1.0,
     "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   },
   "gid://shopify/Product/4614499139662": {
    "brand": "BabyBjörn",
    "quality": 0.9,
    "trend": {
-    "score": 0.325,
+    "score": 0.359,
     "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   },
   "gid://shopify/Product/15397442257280": {
@@ -403,18 +401,18 @@
    "brand": "Liewood",
    "quality": 0.8,
    "trend": {
-    "score": 0.368,
+    "score": 0.459,
     "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   },
   "gid://shopify/Product/9112547852637": {
    "brand": "Metsola",
    "quality": 0.8,
    "trend": {
-    "score": 0.483,
+    "score": 0.494,
     "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   },
   "gid://shopify/Product/6760497676366": {
@@ -425,9 +423,9 @@
    "brand": "Done by Deer",
    "quality": 0.8,
    "trend": {
-    "score": 0.697,
+    "score": 0.54,
     "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   },
   "gid://shopify/Product/6972053028942": {
@@ -446,9 +444,9 @@
    "brand": "Stokke",
    "quality": 0.95,
    "trend": {
-    "score": 0.481,
+    "score": 0.482,
     "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   },
   "gid://shopify/Product/6755922247758": {
@@ -459,72 +457,72 @@
    "brand": "Stokke",
    "quality": 0.95,
    "trend": {
-    "score": 0.481,
+    "score": 0.482,
     "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   },
   "gid://shopify/Product/15905689010560": {
    "brand": "Metsola",
    "quality": 0.8,
    "trend": {
-    "score": 0.483,
+    "score": 0.494,
     "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   },
   "gid://shopify/Product/15634422694272": {
    "brand": "Metsola",
    "quality": 0.8,
    "trend": {
-    "score": 0.483,
+    "score": 0.494,
     "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   },
   "gid://shopify/Product/7273687253173": {
    "brand": "Konges",
    "quality": 0.9,
    "trend": {
-    "score": 0.82,
+    "score": 0.795,
     "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   },
   "gid://shopify/Product/15049103114616": {
    "brand": "Gugguu",
    "quality": 0.82,
    "trend": {
-    "score": 0.574,
+    "score": 0.576,
     "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   },
   "gid://shopify/Product/15204191895927": {
    "brand": "Liewood",
    "quality": 0.8,
    "trend": {
-    "score": 0.368,
+    "score": 0.459,
     "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   },
   "gid://shopify/Product/15067428913528": {
    "brand": "Gugguu",
    "quality": 0.82,
    "trend": {
-    "score": 0.574,
+    "score": 0.576,
     "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   },
   "gid://shopify/Product/15051114873208": {
    "brand": "Gugguu",
    "quality": 0.82,
    "trend": {
-    "score": 0.574,
+    "score": 0.576,
     "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   },
   "gid://shopify/Product/9146690797900": {
@@ -535,9 +533,9 @@
    "brand": "Ergobaby",
    "quality": 0.85,
    "trend": {
-    "score": 0.154,
+    "score": 0.23,
     "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    },
    "expert": {
     "score": 0.714,
@@ -551,9 +549,9 @@
    "brand": "BabyBjörn",
    "quality": 0.9,
    "trend": {
-    "score": 0.325,
+    "score": 0.359,
     "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    },
    "expert": {
     "score": 0.079,
@@ -567,9 +565,9 @@
    "brand": "Tiny Love",
    "quality": 0.7,
    "trend": {
-    "score": 0.813,
+    "score": 0.679,
     "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-    "date": "2026-12-08"
+    "date": "2026-12-11"
    }
   },
   "gid://shopify/Product/3704937316430": {
@@ -580,45 +578,45 @@
    "brand": "Done by Deer",
    "quality": 0.8,
    "trend": {
-    "score": 0.697,
+    "score": 0.54,
     "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   },
   "gid://shopify/Product/15033145393527": {
    "brand": "Liewood",
    "quality": 0.8,
    "trend": {
-    "score": 0.368,
+    "score": 0.459,
     "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   },
   "gid://shopify/Product/6954987716651": {
    "brand": "Done by Deer",
    "quality": 0.8,
    "trend": {
-    "score": 0.697,
+    "score": 0.54,
     "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   },
   "gid://shopify/Product/15021469466999": {
    "brand": "Liewood",
    "quality": 0.8,
    "trend": {
-    "score": 0.368,
+    "score": 0.459,
     "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   },
   "gid://shopify/Product/8880274243928": {
    "brand": "Done by Deer",
    "quality": 0.8,
    "trend": {
-    "score": 0.697,
+    "score": 0.54,
     "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   },
   "gid://shopify/Product/4840771813454": {
@@ -650,9 +648,9 @@
    "brand": "Cybex",
    "quality": 0.95,
    "trend": {
-    "score": 0.39,
+    "score": 0.395,
     "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    },
    "expert": {
     "score": 0.238,
@@ -670,27 +668,27 @@
    "brand": "Cybex",
    "quality": 0.95,
    "trend": {
-    "score": 0.39,
+    "score": 0.395,
     "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   },
   "gid://shopify/Product/15425827799419": {
    "brand": "Joolz",
    "quality": 0.82,
    "trend": {
-    "score": 0.749,
+    "score": 0.078,
     "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   },
   "gid://shopify/Product/10185682125067": {
    "brand": "Emmaljunga",
    "quality": 0.85,
    "trend": {
-    "score": 0.196,
+    "score": 0.199,
     "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   },
   "gid://shopify/Product/15275711824251": {
@@ -701,9 +699,9 @@
    "brand": "Maxi-Cosi",
    "quality": 0.75,
    "trend": {
-    "score": 0.99,
+    "score": 1.0,
     "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    },
    "available": false
   },
@@ -713,7 +711,7 @@
    "trend": {
     "score": 1.0,
     "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   },
   "gid://shopify/Product/7410664734798": {
@@ -724,18 +722,18 @@
    "brand": "BabyBjörn",
    "quality": 0.9,
    "trend": {
-    "score": 0.325,
+    "score": 0.359,
     "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   },
   "gid://shopify/Product/7434012917838": {
    "brand": "Maxi-Cosi",
    "quality": 0.75,
    "trend": {
-    "score": 0.99,
+    "score": 1.0,
     "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   },
   "gid://shopify/Product/15222902522235": {
@@ -744,16 +742,16 @@
    "trend": {
     "score": 1.0,
     "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   },
   "gid://shopify/Product/7003154284622": {
    "brand": "Bugaboo",
    "quality": 0.9,
    "trend": {
-    "score": 0.264,
+    "score": 0.245,
     "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   },
   "gid://shopify/Product/15437744767355": {
@@ -768,18 +766,18 @@
    "brand": "Ergobaby",
    "quality": 0.85,
    "trend": {
-    "score": 0.154,
+    "score": 0.23,
     "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   },
   "gid://shopify/Product/15355206140283": {
    "brand": "Cybex",
    "quality": 0.95,
    "trend": {
-    "score": 0.39,
+    "score": 0.395,
     "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    },
    "expert": {
     "score": 1.0,
@@ -793,9 +791,9 @@
    "brand": "Cybex",
    "quality": 0.95,
    "trend": {
-    "score": 0.39,
+    "score": 0.395,
     "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    },
    "expert": {
     "score": 1.0,
@@ -809,9 +807,9 @@
    "brand": "Cybex",
    "quality": 0.95,
    "trend": {
-    "score": 0.39,
+    "score": 0.395,
     "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   },
   "gid://shopify/Product/15225098076539": {
@@ -843,18 +841,18 @@
    "brand": "Stokke",
    "quality": 0.95,
    "trend": {
-    "score": 0.481,
+    "score": 0.482,
     "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   },
   "gid://shopify/Product/15380397064571": {
    "brand": "Stokke",
    "quality": 0.95,
    "trend": {
-    "score": 0.481,
+    "score": 0.482,
     "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   },
   "gid://shopify/Product/8725965668684": {
@@ -863,7 +861,7 @@
    "trend": {
     "score": 0.75,
     "source": "Toimituksen arvio (korvautuu Google Trends -datalla)",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   },
   "gid://shopify/Product/9017202737484": {
@@ -872,7 +870,7 @@
    "trend": {
     "score": 0.75,
     "source": "Toimituksen arvio (korvautuu Google Trends -datalla)",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   },
   "gid://shopify/Product/14933061894476": {
@@ -881,7 +879,7 @@
    "trend": {
     "score": 0.75,
     "source": "Toimituksen arvio (korvautuu Google Trends -datalla)",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   }
  }
