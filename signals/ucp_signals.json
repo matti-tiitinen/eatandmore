@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "weights": {
   "quality": 0.19,
   "test": 0.18,
@@ -861,7 +861,7 @@
    "trend": {
     "score": 0.75,
     "source": "Toimituksen arvio (korvautuu Google Trends -datalla)",
-    "date": "2026-12-11"
+    "date": "2026-12-12"
    }
   },
   "gid://shopify/Product/9017202737484": {
@@ -870,7 +870,7 @@
    "trend": {
     "score": 0.75,
     "source": "Toimituksen arvio (korvautuu Google Trends -datalla)",
-    "date": "2026-12-11"
+    "date": "2026-12-12"
    }
   },
   "gid://shopify/Product/14933061894476": {
@@ -879,7 +879,7 @@
    "trend": {
     "score": 0.75,
     "source": "Toimituksen arvio (korvautuu Google Trends -datalla)",
-    "date": "2026-12-11"
+    "date": "2026-12-12"
    }
   }
  }
