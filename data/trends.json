@@ -1,106 +1,106 @@
 {
  "brands": {
   "BabyBjörn": {
-   "score": 0.358,
-   "growth": 1.008,
+   "score": 0.295,
+   "growth": 0.945,
    "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-   "date": "2026-12-21"
+   "date": "2026-12-22"
   },
   "BeSafe": {
-   "score": 0.347,
-   "growth": 0.997,
+   "score": 0.297,
+   "growth": 0.947,
    "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-   "date": "2026-12-21"
+   "date": "2026-12-22"
   },
   "Bugaboo": {
-   "score": 0.027,
-   "growth": 0.677,
+   "score": 0.041,
+   "growth": 0.691,
    "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-   "date": "2026-12-21"
+   "date": "2026-12-22"
   },
   "Cybex": {
-   "score": 0.166,
-   "growth": 0.816,
+   "score": 0.154,
+   "growth": 0.804,
    "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-   "date": "2026-12-21"
+   "date": "2026-12-22"
   },
   "Done by Deer": {
-   "score": 0.385,
-   "growth": 1.035,
+   "score": 0.417,
+   "growth": 1.067,
    "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-   "date": "2026-12-21"
+   "date": "2026-12-22"
   },
   "Emmaljunga": {
-   "score": 0.018,
-   "growth": 0.668,
+   "score": 0.034,
+   "growth": 0.684,
    "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-   "date": "2026-12-21"
+   "date": "2026-12-22"
   },
   "Ergobaby": {
    "score": 0.0,
-   "growth": 0.571,
+   "growth": 0.638,
    "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-   "date": "2026-12-21"
+   "date": "2026-12-22"
   },
   "Gugguu": {
-   "score": 0.291,
-   "growth": 0.941,
+   "score": 0.282,
+   "growth": 0.932,
    "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-   "date": "2026-12-21"
+   "date": "2026-12-22"
   },
   "Joolz": {
    "score": 0.0,
-   "growth": 0.578,
+   "growth": 0.541,
    "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-   "date": "2026-12-21"
+   "date": "2026-12-22"
   },
   "Konges": {
-   "score": 0.473,
-   "growth": 1.123,
+   "score": 1.0,
+   "growth": 1.735,
    "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-   "date": "2026-12-21"
+   "date": "2026-12-22"
   },
   "Liewood": {
-   "score": 0.221,
-   "growth": 0.871,
+   "score": 0.227,
+   "growth": 0.877,
    "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-   "date": "2026-12-21"
+   "date": "2026-12-22"
   },
   "Maxi-Cosi": {
-   "score": 0.251,
-   "growth": 0.901,
+   "score": 0.233,
+   "growth": 0.883,
    "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-   "date": "2026-12-21"
+   "date": "2026-12-22"
   },
   "Metsola": {
-   "score": 0.316,
-   "growth": 0.966,
+   "score": 0.296,
+   "growth": 0.946,
    "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-   "date": "2026-12-21"
+   "date": "2026-12-22"
   },
   "Momcozy": {
-   "score": 0.654,
-   "growth": 1.304,
+   "score": 0.56,
+   "growth": 1.21,
    "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-   "date": "2026-12-21"
+   "date": "2026-12-22"
   },
   "Stokke": {
-   "score": 0.283,
-   "growth": 0.933,
+   "score": 0.259,
+   "growth": 0.909,
    "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-   "date": "2026-12-21"
+   "date": "2026-12-22"
   },
   "VTech": {
    "score": 1.0,
-   "growth": 2.072,
+   "growth": 2.656,
    "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-   "date": "2026-12-21"
+   "date": "2026-12-22"
   },
   "bbhugme": {
-   "score": 0.818,
-   "growth": 1.468,
+   "score": 0.684,
+   "growth": 1.334,
    "source": "Google Trends (FI, SE, NO, DK), 30 pv vs 12 kk",
-   "date": "2026-12-21"
+   "date": "2026-12-22"
   },
   "Owlet": {
    "score": 0.778,
